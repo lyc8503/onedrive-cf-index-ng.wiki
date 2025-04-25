@@ -50,7 +50,7 @@
 
 4. Change settings and bind KV storage
 
-   Navigate to `Settings - Functions - Compatibility flags`, set `nodejs_compat` for `Production compatibility flags`
+   Navigate to `Settings - Functions - Compatibility flags`, set `nodejs_compat` for `Production compatibility flags`. (Just type in "nodejs_compat" and save it, this option [might be missing](https://github.com/lyc8503/onedrive-cf-index-ng/issues/50#issuecomment-2830405853) from the dropdown menu.)
 
    <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/3ebf6df9-d674-4188-9d4d-b5b3d6184ac6" alt="func" width="1024"/>
 
