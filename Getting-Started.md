@@ -5,6 +5,8 @@
 - 15 minutes of time
 - [Optional] a domain if you want to use custom domain (via CNAME)
 
+*Cloudflare has been updating the Workers Dashboard UI, so the UI you see may not be exactly the same as the screenshot, but the steps you need to take remain the same.*
+
 ## Steps
 1. Fork [this repo](https://github.com/lyc8503/onedrive-cf-index-ng) to your own account. *(Maybe btw give it a star before forking? :3)*
 
@@ -68,6 +70,8 @@
 
    Bind the created KV storage with `Variable name` set to `ONEDRIVE_CF_INDEX_KV`.
 
+   Unlike the previous step, the **`Variable name`** here **MUST BE** **`ONEDRIVE_CF_INDEX_KV`**, [otherwise it won't work](https://github.com/lyc8503/onedrive-cf-index-ng/issues/40).
+   
    <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/d0044b06-b837-4edf-9f6a-b7fdad31b394" alt="bind" width="1024"/>
 
    Now all config is done! Trigger a redeployment manually via Cloudflare dashboard as below or via modifying a random file in your GitHub repo to pick up the new config.
